@@ -1,0 +1,5 @@
+{
+  "audience": "developer",
+  "exempt": true,
+  "exempt_reason": "Open-source developer CLI and agency WCAG 2.2 AA & EAA (EN 301 549) accessibility utility kit where axe-core, WCAG, DOM/CSS, and JSON CLI input/output terms are native developer vocabulary."
+}

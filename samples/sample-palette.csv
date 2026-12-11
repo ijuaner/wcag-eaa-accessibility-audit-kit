@@ -1,0 +1,6 @@
+label,fg,bg,target
+Muted disclaimer text,#94a3b8,#ffffff,4.5
+Primary CTA button,#ffffff,#1d4ed8,4.5
+Warning badge text,#f59e0b,#ffffff,4.5
+Dark mode body text,#e2e8f0,#0f172a,4.5
+Input border (UI component),#cbd5e1,#ffffff,3.0

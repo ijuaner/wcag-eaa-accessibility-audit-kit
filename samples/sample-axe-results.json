@@ -1,0 +1,58 @@
+{
+  "url": "https://demo-shop.example.com/checkout",
+  "timestamp": "2026-12-11T10:00:00Z",
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "tags": ["wcag2aa", "wcag143"],
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast",
+      "nodes": [
+        {
+          "target": [".checkout-note", "p.muted-disclaimer"],
+          "html": "<p class=\"muted-disclaimer\" style=\"color:#94a3b8;background:#ffffff\">VAT calculated at next step</p>"
+        }
+      ]
+    },
+    {
+      "id": "button-name",
+      "impact": "critical",
+      "tags": ["wcag2a", "wcag412"],
+      "help": "Buttons must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/button-name",
+      "nodes": [
+        {
+          "target": ["button.cart-remove-icon"],
+          "html": "<button class=\"cart-remove-icon\"><svg aria-hidden=\"true\"></svg></button>"
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "tags": ["wcag2a", "wcag111"],
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt",
+      "nodes": [
+        {
+          "target": ["img.product-thumb"],
+          "html": "<img class=\"product-thumb\" src=\"/img/lamp.jpg\">"
+        }
+      ]
+    },
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "tags": ["wcag22aa", "wcag258"],
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/target-size",
+      "nodes": [
+        {
+          "target": ["a.qty-minus"],
+          "html": "<a class=\"qty-minus\" href=\"#dec\">-</a>"
+        }
+      ]
+    }
+  ]
+}
