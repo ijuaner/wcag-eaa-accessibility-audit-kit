@@ -3,7 +3,7 @@
 Zero-dependency **Node.js** & **Python** CLI utilities, WCAG 2.2 + European Accessibility Act (EAA / EN 301 549) agency checklists, and an EU Accessibility Statement template — designed for web developers, QA teams, and digital agencies running 100% offline accessibility audits.
 
 > **Need one-click browser audits with automatic cropped violation screenshots & white-label client PDFs?**
-> Try **[AuditSeal](https://auditseal.newideas.cc?utm_source=github)** — a 100% local Chrome & Edge accessibility extension powered by bundled `axe-core` with zero cloud uploads ([Chrome Web Store](https://chromewebstore.google.com/detail/hhdpahohhhfoikdjkgeegmkpllngcldl) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cabcpinjahjcjkkaechnpoombbnkcmbh)).
+> Try **[AuditSeal](https://auditseal.newideas.cc?utm_source=github)** — a 100% local Chrome, Edge & Firefox accessibility extension powered by bundled `axe-core` with zero cloud uploads ([Chrome Web Store](https://chromewebstore.google.com/detail/hhdpahohhhfoikdjkgeegmkpllngcldl) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cabcpinjahjcjkkaechnpoombbnkcmbh) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/auditseal-wcag-audit/)).
 
 ---
 
