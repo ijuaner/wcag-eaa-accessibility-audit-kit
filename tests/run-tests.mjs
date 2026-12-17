@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { contrastRatio, findClosestPassingHex } from '../bin/contrast-fix.mjs';
 import { csvEscape, mapAxeReport, toJiraCsv, toRemediationCsv } from '../bin/wcag-eaa-mapper.mjs';
+import { assessEaaScope } from '../bin/eaa-scope-check.mjs';
 
 // 1. W3C Contrast ratio accuracy
 const blackWhite = contrastRatio('#000000', '#FFFFFF');
@@ -53,6 +54,40 @@ const pyOut = execFileSync('python3', [
   '--fail-on-error',
 ], { encoding: 'utf8' });
 assert.ok(pyOut.includes('[PASS]'));
+
+// 5. EU EAA / BFSG scope & risk CLI
+const deHigh = assessEaaScope({
+  market: 'eu_de',
+  sector: 'ecommerce',
+  size: 'smb_enterprise',
+  posture: 'overlay_only',
+  statement: 'no',
+});
+assert.equal(deHigh.riskLevel, 'HIGH');
+assert.ok(deHigh.fineRef.includes('€100,000'));
+assert.ok(deHigh.flags.some((f) => f.includes('Overlay Widget Warning')));
+
+const frMicro = assessEaaScope({
+  market: 'eu_fr',
+  sector: 'ecommerce',
+  size: 'micro',
+  posture: 'full_qa',
+  statement: 'yes',
+});
+assert.equal(frMicro.riskLevel, 'LOW_BASELINE');
+assert.ok(frMicro.scopeHeadline.includes('Microenterprise'));
+
+const scopeCliOut = execFileSync('node', [
+  'bin/eaa-scope-check.mjs',
+  '--market', 'eu_de',
+  '--sector', 'ecommerce',
+  '--size', 'smb_enterprise',
+  '--posture', 'none',
+  '--statement', 'no',
+  '--markdown',
+], { encoding: 'utf8' });
+assert.ok(scopeCliOut.includes('EU EAA & WCAG 2.2 AA Scope Brief'));
+assert.ok(scopeCliOut.includes('not legal advice'));
 
 fs.rmSync(tmpDir, { recursive: true, force: true });
 console.log('ALL TESTS PASSED (wcag-eaa-accessibility-audit-kit)');

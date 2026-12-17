@@ -4,6 +4,8 @@ Zero-dependency **Node.js** & **Python** CLI utilities, WCAG 2.2 + European Acce
 
 > **Need one-click browser audits with automatic cropped violation screenshots & white-label client PDFs?**
 > Try **[AuditSeal](https://auditseal.newideas.cc?utm_source=github)** — a 100% local Chrome, Edge & Firefox accessibility extension powered by bundled `axe-core` with zero cloud uploads ([Chrome Web Store](https://chromewebstore.google.com/detail/hhdpahohhhfoikdjkgeegmkpllngcldl) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cabcpinjahjcjkkaechnpoombbnkcmbh) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/auditseal-wcag-audit/)).
+>
+> **Prefer a zero-install browser version?** Use the free 100% client-side **[WCAG 2.2 Contrast Fixer, HTML Pre-Checker & EU EAA / BFSG Clause Lookup](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/?utm_source=github)** or the **[Agency Audit ROI & EU EAA Risk Calculator](https://auditseal.newideas.cc/compare/axe-devtools-wave-alternative/?utm_source=github)**.
 
 ---
 
@@ -11,10 +13,11 @@ Zero-dependency **Node.js** & **Python** CLI utilities, WCAG 2.2 + European Acce
 
 1. **`bin/contrast-fix.mjs` (Node.js >= 18, zero deps)** — Computes exact W3C WCAG 2.2 relative luminance & contrast ratios for single color pairs or batch CSV palettes, and finds the **closest passing WCAG AA replacement hex color** along the same hue.
 2. **`bin/wcag-eaa-mapper.mjs` (Node.js >= 18, zero deps)** — Maps standard `axe-core` JSON audit reports into **WCAG 2.2 criteria**, **EU EAA (`EN 301 549`) clause IDs**, **POUR principles**, **ADA Title III high-risk triggers**, a **0–100 Health Score**, and exports formula-safe **Remediation CSV** and **Jira Bulk Import CSV** files.
-3. **`python/contrast_checker.py` (Python >= 3.9, stdlib only)** — Offline CI/CD contrast checker with `--fail-on-error` exit status for design token pipelines.
-4. **`checklists/wcag-22-aa-eaa-en301549-checklist.md`** — Practical agency QA checklist covering automated baseline checks, all new WCAG 2.2 criteria (`2.4.11`, `2.5.7`, `2.5.8`, `3.2.6`, `3.3.7`, `3.3.8`), and manual keyboard/zoom verification.
-5. **`templates/eu-eaa-accessibility-statement-template.md`** — Copy-paste EU EAA / EN 301 549 / German BFSG accessibility statement template for client handoff.
-6. **`samples/`** — Ready-to-run `sample-axe-results.json` and `sample-palette.csv` so you can test every command in 5 seconds.
+3. **`bin/eaa-scope-check.mjs` (Node.js >= 18, zero deps)** — Generates a deterministic **EU EAA (Directive 2019/882) / German BFSG / French RGAA** applicability & priority scope brief (CLI text, JSON, or copy-paste Markdown for client proposals; operational planning helper, not legal advice).
+4. **`python/contrast_checker.py` (Python >= 3.9, stdlib only)** — Offline CI/CD contrast checker with `--fail-on-error` exit status for design token pipelines.
+5. **`checklists/wcag-22-aa-eaa-en301549-checklist.md`** — Practical agency QA checklist covering automated baseline checks, all new WCAG 2.2 criteria (`2.4.11`, `2.5.7`, `2.5.8`, `3.2.6`, `3.3.7`, `3.3.8`), and manual keyboard/zoom verification.
+6. **`templates/eu-eaa-accessibility-statement-template.md`** — Copy-paste EU EAA / EN 301 549 / German BFSG accessibility statement template for client handoff.
+7. **`samples/`** — Ready-to-run `sample-axe-results.json` and `sample-palette.csv` so you can test every command in 5 seconds.
 
 ---
 
@@ -47,13 +50,19 @@ node bin/wcag-eaa-mapper.mjs samples/sample-axe-results.json \
   --jira /tmp/jira-bulk-import.csv
 ```
 
-### 3. Gate CSS contrast ratios in Python CI pipelines
+### 3. Generate an EU EAA / German BFSG client scope brief (Markdown or JSON)
+
+```bash
+node bin/eaa-scope-check.mjs --market eu_de --sector ecommerce --size smb_enterprise --posture none --statement no --markdown
+```
+
+### 4. Gate CSS contrast ratios in Python CI pipelines
 
 ```bash
 python3 python/contrast_checker.py --csv samples/sample-palette.csv --fail-on-error
 ```
 
-### 4. Run the test suite
+### 5. Run the test suite
 
 ```bash
 node tests/run-tests.mjs
@@ -66,9 +75,12 @@ node tests/run-tests.mjs
 - **100% local execution** — zero network requests, zero telemetry, zero third-party packages.
 - Safe for authenticated staging portals, client intranets, and regulated EU enterprise builds.
 
-## Further Guides
+## Free Browser Tools & Further Guides
 
+- [Free WCAG 2.2 Contrast Fixer, HTML Pre-Checker & EU EAA / BFSG Clause Lookup](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/?utm_source=github)
+- [AuditSeal vs axe DevTools Pro & WAVE — Agency ROI & EU EAA Scope Risk Calculator](https://auditseal.newideas.cc/compare/axe-devtools-wave-alternative/?utm_source=github)
 - [WCAG 2.2 AA & EU EAA Client Audit PDF Checklist](https://auditseal.newideas.cc/guides/wcag-22-eaa-client-audit-pdf-checklist/?utm_source=github)
+- Localized EU Compliance Guides: [Deutsch (BFSG / Barrierefreiheitsstärkungsgesetz)](https://auditseal.newideas.cc/de/?utm_source=github) · [Français (EU EAA / RGAA)](https://auditseal.newideas.cc/fr/?utm_source=github)
 
 ## License
 
