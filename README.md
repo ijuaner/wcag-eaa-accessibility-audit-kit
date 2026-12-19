@@ -5,7 +5,10 @@ Zero-dependency **Node.js** & **Python** CLI utilities, WCAG 2.2 + European Acce
 > **Need one-click browser audits with automatic cropped violation screenshots & white-label client PDFs?**
 > Try **[AuditSeal](https://auditseal.newideas.cc?utm_source=github)** — a 100% local Chrome, Edge & Firefox accessibility extension powered by bundled `axe-core` with zero cloud uploads ([Chrome Web Store](https://chromewebstore.google.com/detail/hhdpahohhhfoikdjkgeegmkpllngcldl) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cabcpinjahjcjkkaechnpoombbnkcmbh) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/auditseal-wcag-audit/)).
 >
-> **Prefer a zero-install browser version?** Use the free 100% client-side **[WCAG 2.2 Contrast Fixer, HTML Pre-Checker & EU EAA / BFSG Clause Lookup](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/?utm_source=github)** or the **[Agency Audit ROI & EU EAA Risk Calculator](https://auditseal.newideas.cc/compare/axe-devtools-wave-alternative/?utm_source=github)**.
+> **Building or maintaining WordPress & WooCommerce sites?**
+> Try **[AuditSeal for WordPress & WooCommerce](https://auditseal.newideas.cc/wordpress/?utm_source=github)** — a **100% GPLv2+ zero-overlay** local `axe-core` plugin (`0 KB` public frontend JS, no forced accounts) for Gutenberg & WooCommerce pre-publish WCAG 2.2 AA, EU EAA (`EN 301 549`), German BFSG & French RGAA checks ([Download Free Core ZIP](https://auditseal.newideas.cc/wordpress/?utm_source=github#install-guide) · [Live Sample Agency PDF](https://auditseal.newideas.cc/wordpress/?utm_source=github#sample-pdf)).
+>
+> **Prefer a zero-install browser tool?** Use the free 100% client-side **[WCAG 2.2 Contrast Fixer, HTML Pre-Checker & EU EAA / BFSG Clause Lookup](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/?utm_source=github)** or the **[Agency Audit ROI & EU EAA Risk Calculator](https://auditseal.newideas.cc/compare/axe-devtools-wave-alternative/?utm_source=github)**.
 
 ---
 
@@ -75,8 +78,9 @@ node tests/run-tests.mjs
 - **100% local execution** — zero network requests, zero telemetry, zero third-party packages.
 - Safe for authenticated staging portals, client intranets, and regulated EU enterprise builds.
 
-## Free Browser Tools & Further Guides
+## Free Browser Tools, WordPress Plugin & Further Guides
 
+- **[AuditSeal for WordPress & WooCommerce (100% GPLv2+ Zero-Overlay Plugin · Direct Free Core ZIP)](https://auditseal.newideas.cc/wordpress/?utm_source=github)** — Local `axe-core` pre-publish WCAG 2.2 AA, EU EAA (`EN 301 549`), German BFSG & French RGAA scanner for Gutenberg & WooCommerce (`0 KB` frontend overlay JS; optional Pro Agency white-label PDF & bulk exports)
 - [Free WCAG 2.2 Contrast Fixer, HTML Pre-Checker & EU EAA / BFSG Clause Lookup](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/?utm_source=github)
 - [AuditSeal vs axe DevTools Pro & WAVE — Agency ROI & EU EAA Scope Risk Calculator](https://auditseal.newideas.cc/compare/axe-devtools-wave-alternative/?utm_source=github)
 - [WCAG 2.2 AA & EU EAA Client Audit PDF Checklist](https://auditseal.newideas.cc/guides/wcag-22-eaa-client-audit-pdf-checklist/?utm_source=github)
