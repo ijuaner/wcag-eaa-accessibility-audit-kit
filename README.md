@@ -8,7 +8,7 @@ Zero-dependency **Node.js** & **Python** CLI utilities, WCAG 2.2 + European Acce
 > **Building or maintaining WordPress & WooCommerce sites?**
 > Try **[AuditSeal for WordPress & WooCommerce](https://auditseal.newideas.cc/wordpress/?utm_source=github)** — a **100% GPLv2+ zero-overlay** local `axe-core` plugin (`0 KB` public frontend JS, no forced accounts) for Gutenberg & WooCommerce pre-publish WCAG 2.2 AA, EU EAA (`EN 301 549`), German BFSG & French RGAA checks ([Download Free Core ZIP](https://auditseal.newideas.cc/wordpress/?utm_source=github#install-guide) · [Live Sample Agency PDF](https://auditseal.newideas.cc/wordpress/?utm_source=github#sample-pdf)).
 >
-> **Prefer a zero-install browser tool?** Use the free 100% client-side **[WCAG 2.2 Contrast Fixer, HTML Pre-Checker & EU EAA / BFSG Clause Lookup](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/?utm_source=github)** or the **[Agency Audit ROI & EU EAA Risk Calculator](https://auditseal.newideas.cc/compare/axe-devtools-wave-alternative/?utm_source=github)**.
+> **Prefer a zero-install browser tool?** Use the free 100% client-side **[WCAG 2.2 Contrast Fixer, HTML Pre-Checker & EU EAA / BFSG Clause Lookup](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/?utm_source=github)**, the **[EU EAA / German BFSG / French RGAA Accessibility Statement Generator](https://auditseal.newideas.cc/tools/eaa-accessibility-statement-generator/?utm_source=github)**, or the **[Agency Audit ROI & EU EAA Risk Calculator](https://auditseal.newideas.cc/compare/axe-devtools-wave-alternative/?utm_source=github)**.
 
 ---
 
@@ -19,7 +19,7 @@ Zero-dependency **Node.js** & **Python** CLI utilities, WCAG 2.2 + European Acce
 3. **`bin/eaa-scope-check.mjs` (Node.js >= 18, zero deps)** — Generates a deterministic **EU EAA (Directive 2019/882) / German BFSG / French RGAA** applicability & priority scope brief (CLI text, JSON, or copy-paste Markdown for client proposals; operational planning helper, not legal advice).
 4. **`python/contrast_checker.py` (Python >= 3.9, stdlib only)** — Offline CI/CD contrast checker with `--fail-on-error` exit status for design token pipelines.
 5. **`checklists/wcag-22-aa-eaa-en301549-checklist.md`** — Practical agency QA checklist covering automated baseline checks, all new WCAG 2.2 criteria (`2.4.11`, `2.5.7`, `2.5.8`, `3.2.6`, `3.3.7`, `3.3.8`), and manual keyboard/zoom verification.
-6. **`templates/eu-eaa-accessibility-statement-template.md`** — Copy-paste EU EAA / EN 301 549 / German BFSG accessibility statement template for client handoff.
+6. **`templates/eu-eaa-accessibility-statement-template.md`** — Copy-paste EU EAA / EN 301 549 / German BFSG accessibility statement template for client handoff (or build clean EN/DE/FR semantic HTML & Markdown interactively with the [Browser-Local Accessibility Statement Generator](https://auditseal.newideas.cc/tools/eaa-accessibility-statement-generator/?utm_source=github)).
 7. **`samples/`** — Ready-to-run `sample-axe-results.json` and `sample-palette.csv` so you can test every command in 5 seconds.
 
 ---
@@ -82,6 +82,7 @@ node tests/run-tests.mjs
 
 - **[AuditSeal for WordPress & WooCommerce (100% GPLv2+ Zero-Overlay Plugin · Direct Free Core ZIP)](https://auditseal.newideas.cc/wordpress/?utm_source=github)** — Local `axe-core` pre-publish WCAG 2.2 AA, EU EAA (`EN 301 549`), German BFSG & French RGAA scanner for Gutenberg & WooCommerce (`0 KB` frontend overlay JS; optional Pro Agency white-label PDF & bulk exports)
 - [Free WCAG 2.2 Contrast Fixer, HTML Pre-Checker & EU EAA / BFSG Clause Lookup](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/?utm_source=github)
+- [Free EU EAA, German BFSG (Anlage 3) & French RGAA Accessibility Statement Generator (Semantic HTML & Markdown)](https://auditseal.newideas.cc/tools/eaa-accessibility-statement-generator/?utm_source=github)
 - [AuditSeal vs axe DevTools Pro & WAVE — Agency ROI & EU EAA Scope Risk Calculator](https://auditseal.newideas.cc/compare/axe-devtools-wave-alternative/?utm_source=github)
 - [WCAG 2.2 AA & EU EAA Client Audit PDF Checklist](https://auditseal.newideas.cc/guides/wcag-22-eaa-client-audit-pdf-checklist/?utm_source=github)
 - Localized EU Compliance Guides: [Deutsch (BFSG / Barrierefreiheitsstärkungsgesetz)](https://auditseal.newideas.cc/de/?utm_source=github) · [Français (EU EAA / RGAA)](https://auditseal.newideas.cc/fr/?utm_source=github)
